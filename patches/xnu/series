@@ -1,0 +1,2 @@
+# SM8475-specific patches are intentionally empty in the first Format 2 pass.
+# Board and OS changes live in their owning layers.

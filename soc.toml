@@ -1,0 +1,12 @@
+schema_version = 2
+
+[soc]
+name = "SM8475"
+description = "Qualcomm SM8475 common hardware facts for Thor-class boards."
+
+[kernel]
+config_fragments = ["soc:configs/sm8475.config"]
+patch_series = ["soc:patches/xnu/series"]
+
+[device_tree]
+include_dirs = ["soc:dts"]

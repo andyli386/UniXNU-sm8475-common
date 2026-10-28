@@ -1,0 +1,13 @@
+/dts-v1/;
+
+/*
+ * Shared SM8475 include point. The first Thor board keeps the complete
+ * vendor-derived DT in dts/thor.dts so memory reservations and peripheral
+ * phandles remain byte-for-byte reviewable. Common CPU/GIC/UFS definitions
+ * move here only after a second SM8475 board confirms identical wiring.
+ */
+/ {
+    sm8475_common: sm8475-common {
+        compatible = "qcom,sm8475-common";
+    };
+};
